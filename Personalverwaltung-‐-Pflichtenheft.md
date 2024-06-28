@@ -58,17 +58,17 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 
 #### 3.1 System aus Nutzerperspektive
 
-![UseCase]("S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\UseCase.PNG")
+![UseCase]("https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/UseCase.PNG")
 
 ---
 
 #### 3.2 GUI - Mockup
-![Mockup](/assets/Mockup.PNG)![](<S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\Mockup.PNG>)
+![Mockup]("")
 
 ---
 
 ### 3.3 Aktivitätsdiagramm
-![ActivityDiagram](/assets/Aktivitätsdiagramm.PNG)![](<S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\Aktivitätsdiagramm.PNG>)
+![ActivityDiagram]("")
 
 ---
 
