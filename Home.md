@@ -1,1 +1,1 @@
-Welcome to the RicksGym wiki!
+Wiki Einträge und Pflichtenhefte der FS224-Miniprojekt-Gruppen.
