@@ -63,12 +63,12 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 ---
 
 #### 3.2 GUI - Mockup
-![Mockup]("")
+![Mockup](https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/Mockup.png)
 
 ---
 
 ### 3.3 Aktivitätsdiagramm
-![ActivityDiagram]("")
+![ActivityDiagram](https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/Aktivit%C3%A4tsdiagramm.PNG)
 
 ---
 
@@ -77,7 +77,7 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 ## 4. Umsetzung der Funktionalitäten
 #### 4.1 Klassendiagramm
 
-![Klassendiagramm](/assets/Klassendiagramm.PNG)![](<S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\Klassendiagramm.PNG>)
+![Klassendiagramm](https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/Klassendiagramm.PNG)
 
 ---
 
