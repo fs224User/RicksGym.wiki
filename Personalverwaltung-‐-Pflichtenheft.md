@@ -57,7 +57,8 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 ## 3. Implementierungsentwurf
 
 #### 3.1 System aus Nutzerperspektive
-![UseCaseDiagramm](/assets/UseCase.PNG)![](<S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\UseCase.PNG>)
+
+![UseCase]("S:\Tim-Zander\1 - SWD\Personal-Verwaltung-Projekt\assets\UseCase.PNG")
 
 ---
 
