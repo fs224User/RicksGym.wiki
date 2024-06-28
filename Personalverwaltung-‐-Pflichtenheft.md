@@ -58,7 +58,7 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 
 #### 3.1 System aus Nutzerperspektive
 
-![UseCase]("https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/UseCase.PNG")
+![UseCase](https://github.com/fs224User/RicksGym/blob/Personalverwaltung-Wiki-Assets/Wiki-Assets-Personalverwaltung/UseCase.PNG)
 
 ---
 
