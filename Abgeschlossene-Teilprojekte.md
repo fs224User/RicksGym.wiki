@@ -2,7 +2,7 @@
 |Gruppe|Abgeschlossen|
 |------|-------------|
 |DB||
-|Landing-Page|-[ ] Check|
+|Landing-Page|- [ ] Check|
 |Einstellungen|
 |Personal||
 |Kurse||
