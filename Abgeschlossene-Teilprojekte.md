@@ -1,4 +1,3 @@
-# Gruppen
 |Gruppe|Abgeschlossen|
 |------|-------------|
 |DB||
