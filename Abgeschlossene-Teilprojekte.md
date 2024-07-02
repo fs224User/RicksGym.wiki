@@ -1,9 +1,9 @@
 |Gruppe|Abgeschlossen|
 |------|-------------|
-|DB|[x]|
-|Landing-Page|[ ]|
-|Einstellungen|[ ]|
-|Personal|[ ]|
-|Kurse|[ ]|
-|Geräte|[ ]|
-|Kunden|[ ]|
+|DB|[ x ]|
+|Landing-Page|[  ]|
+|Einstellungen|[  ]|
+|Personal|[  ]|
+|Kurse|[  ]|
+|Geräte|[  ]|
+|Kunden|[  ]|
