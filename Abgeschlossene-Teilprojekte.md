@@ -1,13 +1,10 @@
 # Gruppen
 |Gruppe|Abgeschlossen|
 |------|-------------|
-|DB| - [ ] ja |
+|DB|:white-checkmark:|
 |Landing-Page||
 |Einstellungen|
 |Personal||
 |Kurse||
 |Geräte||
 |Kunden||
-
-
-- [ ] Check
