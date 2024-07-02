@@ -1,7 +1,7 @@
 # Gruppen
 |Gruppe|Abgeschlossen|
 |------|-------------|
-|DB|:white-checkmark:|
+|DB||
 |Landing-Page||
 |Einstellungen|
 |Personal||
