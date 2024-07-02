@@ -1,6 +1,6 @@
 |Gruppe|Abgeschlossen|
 |------|-------------|
-|DB|[ x ]|
+|DB|:[ x ]:|
 |Landing-Page|[  ]|
 |Einstellungen|[  ]|
 |Personal|[  ]|
