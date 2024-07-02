@@ -1,7 +1,7 @@
 # Gruppen
 |Gruppe|Abgeschlossen|
 |------|-------------|
-|DB| - [] ja|
+|DB| - [ ] ja |
 |Landing-Page||
 |Einstellungen|
 |Personal||
