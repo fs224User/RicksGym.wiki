@@ -5,5 +5,5 @@
 |Einstellungen|[ x ]|
 |Personal|[ x ]|
 |Kurse|[ x ]|
-|Geräte|[x]|
+|Geräte|[ x ]|
 |Kunden|[ x ]|
