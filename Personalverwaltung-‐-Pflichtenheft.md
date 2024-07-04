@@ -96,5 +96,5 @@ Der Techstack setzt sich aus den folgenden Technologien zusammen:
 |-------|---------------|------------|
 |DatabaseHandler|8|Tim|
 |FileHelper|2|Tim|
-|Employee|6-8|Allan|
+|Employee|6-8|Alan|
 |GUI|12|Leon|
